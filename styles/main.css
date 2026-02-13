@@ -1,0 +1,82 @@
+/*
+Jason Buzzeo
+CTI110 - ch04 Project: Making Your Web Pages Responsive
+02.13.2026
+*/
+
+body {
+    display: grid;
+}
+
+#image-flex {
+    display: flex;
+}
+
+#image-flex img {
+    width: 100%;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+}
+
+li {
+    display: block;
+    width: 100px;
+    height: 30px;
+    margin: 0px 10px 0px 10px;
+    text-align: center;
+
+}
+
+li a {
+    text-decoration: none;
+    color: black;
+    display: block;
+    height: 30px;
+}
+
+li a:hover {
+    background-color: black;
+    color: aliceblue;
+}
+
+
+/*Tablet*/
+@media screen and (min-width: 320px) {  
+    figure {
+        margin: 5px;
+    }
+}
+
+/*#PC*/
+@media screen and (min-width: 480px) {
+
+}
+
+
+/*Smartphone*/
+@media screen and (max-width: 319px) {
+    ul {
+        flex-direction: column;
+    }
+
+    li {
+        margin: 10px 0px 10px 0px;
+    }
+
+    #image-flex {
+        flex-direction: column;
+    }
+    
+    figure {
+        margin: 5px;
+    }
+
+    header{ font-size: .8em;}
+
+    h1 {font-size: .8em;}
+
+    footer { font-size: .6em;}
+}    
